@@ -11,12 +11,12 @@
 ## 平台说明
 
 ### Windows 电脑版
-1. 下载 `TheDreamofDeath-New-vX.rar`
+1. 下载 `TheDreamofDeath-New-X.rar`
 2. 解压到指定路径，例如 `D:\Games\TheDreamofDeath`
 3. 运行 `Game.exe`
 
 ### Android 手机版
-1. 下载 `TheDreamofDeath-New-vX.apk`
+1. 下载 `TheDreamofDeath-New-X.apk`
 2. 允许“安装未知来源应用”
 3. 安装并运行
 
