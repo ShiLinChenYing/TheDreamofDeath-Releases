@@ -1,6 +1,6 @@
 # The Dream of Death
 
-自制 RPG Maker MV 游戏成品发布页。
+自制 RPG Maker MV 游戏 “死亡梦境” 成品发布页。
 
 ## 下载最新版本
 
